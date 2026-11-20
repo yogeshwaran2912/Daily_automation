@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-04",
+  "started": "2026-11-04T00:40:56",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "8:15 AM",
+      "Bhavani",
+      "Srinivasan",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "11:30 AM",
+      "Tamilarasan",
+      "K",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "1:15 PM",
+      "Santhosh",
+      "C",
+      "Microsoft",
+      "AI-103",
+      "No"
+    ],
+    [
+      "4:00 PM",
+      "Ineavan",
+      "M",
+      "Amazon Web Services",
+      "AIF-C01",
+      "No"
+    ],
+    [
+      "4:30 PM",
+      "Ajay",
+      "Rajan",
+      "Microsoft",
+      "GH-300",
+      "No"
+    ],
+    [
+      "6:00 PM",
+      "VARATHA RAJU",
+      "SKV",
+      "Microsoft",
+      "AI-300",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_04-11-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-11-04T00:42:22",
+  "log": [
+    "[00:40:56] Exam date: Wednesday, 04-11-2026",
+    "[00:41:00] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:41:06] Connected to Chrome",
+    "[00:41:06] Opening Pearson VUE login page",
+    "[00:41:09] Login submitted",
+    "[00:41:29] Clicked Site Manager",
+    "[00:41:32] Clicked Availability",
+    "[00:41:34] Clicked Roster",
+    "[00:41:37] Set exam date 04-11-2026",
+    "[00:41:40] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[00:41:40] 6 exam(s) on 04-11-2026",
+    "[00:41:40] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_04-11-2026.xlsx",
+    "[00:41:47] Using the open web.whatsapp.com tab",
+    "[00:41:48] Waiting for WhatsApp Web to load",
+    "[00:41:51] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:41:57] File attached, sending",
+    "[00:42:01] Sent PearsonVUE_Exams_04-11-2026.xlsx on WhatsApp",
+    "[00:42:03] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:42:13] File attached, sending",
+    "[00:42:22] Sent PearsonVUE_Exams_04-11-2026.xlsx on WhatsApp"
+  ]
+}

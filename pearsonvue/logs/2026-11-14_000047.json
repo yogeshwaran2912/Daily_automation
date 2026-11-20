@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-14",
+  "started": "2026-11-14T00:00:06",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "6:00 AM",
+      "P M",
+      "Rajeshkumar",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "6:15 AM",
+      "Mohammad Najeebuddin",
+      "Mohammad Fazluddin",
+      "Amazon Web Services",
+      "AIF-C01",
+      "No"
+    ],
+    [
+      "8:00 AM",
+      "ANAND",
+      "GOPALAN",
+      "Google Cloud",
+      "PR000258",
+      "No"
+    ],
+    [
+      "9:15 AM",
+      "Preethi",
+      "V",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "10:15 AM",
+      "Shabaz",
+      "Khan Y",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "11:30 AM",
+      "Sivashankaran",
+      "Manickam",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "12:30 PM",
+      "Mithill",
+      "Jain M",
+      "Amazon Web Services",
+      "CLF-C02",
+      "No"
+    ],
+    [
+      "2:00 PM",
+      "Dewakaran",
+      "Sagayaraj",
+      "Microsoft",
+      "DP-600",
+      "No"
+    ],
+    [
+      "2:15 PM",
+      "Hema",
+      "A",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "4:00 PM",
+      "Nagarani",
+      "Ramaraj",
+      "Microsoft",
+      "AZ-900",
+      "No"
+    ],
+    [
+      "4:30 PM",
+      "subramanyam",
+      "gurajala",
+      "Microsoft",
+      "DP-600",
+      "No"
+    ],
+    [
+      "5:15 PM",
+      "Preethi",
+      "V",
+      "Anthropic",
+      "CCDV-F",
+      "No"
+    ],
+    [
+      "7:15 PM",
+      "Vijayakumar",
+      "Ramachandran",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "7:30 PM",
+      "christy",
+      ".",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_14-11-2026.xlsx",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\pvue_daily.py\", line 856, in main\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\pvue_daily.py\", line 785, in send_whatsapp\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\pvue_daily.py\", line 648, in open_whatsapp\nRuntimeError: WhatsApp Web is not logged in (QR code shown) - scan it once in the Advantage pro Chrome\n",
+  "finished": "2026-11-14T00:00:47",
+  "log": [
+    "[00:00:05] Exam date: Saturday, 14-11-2026",
+    "[00:00:14] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:00:20] Connected to Chrome",
+    "[00:00:20] Opening Pearson VUE login page",
+    "[00:00:20] Already logged in",
+    "[00:00:21] Clicked Site Manager",
+    "[00:00:23] Clicked Availability",
+    "[00:00:25] Clicked Roster",
+    "[00:00:28] Set exam date 14-11-2026",
+    "[00:00:31] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[00:00:31] 14 exam(s) on 14-11-2026",
+    "[00:00:31] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_14-11-2026.xlsx",
+    "[00:00:35] Opening https://web.whatsapp.com/ in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:00:39] Waiting for WhatsApp Web to load",
+    "[00:00:47] Screenshot saved: 2026-11-14_000047_whatsapp.png",
+    "[00:00:47] FAILED: WhatsApp Web is not logged in (QR code shown) - scan it once in the Advantage pro Chrome",
+    "[00:00:47] Screenshot saved: 2026-11-14_000047_error.png"
+  ]
+}

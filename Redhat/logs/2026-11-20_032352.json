@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-21",
+  "started": "2026-11-20T03:23:11",
+  "columns": [],
+  "rows": {
+    "2093": [],
+    "2337": [],
+    "2394": []
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_21-11-2026.xlsx",
+  "finished": "2026-11-20T03:23:52",
+  "log": [
+    "[03:23:11] Exam date: Saturday, 21-11-2026",
+    "[03:23:14] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[03:23:19] Connected to Chrome",
+    "[03:23:20] Clicked the menu (3 lines)",
+    "[03:23:21] Clicked Exam Deliveries",
+    "[03:23:22] Exam Status = Scheduled",
+    "[03:23:24] Time Zone = Asia/Calcutta",
+    "[03:23:25] From date = 21-11-2026",
+    "[03:23:26] To date = 21-11-2026",
+    "[03:23:28] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[03:23:28] Searching location 2093",
+    "[03:23:35]   location 2093: 0 exam(s)",
+    "[03:23:36] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[03:23:37] Searching location 2337",
+    "[03:23:43]   location 2337: 0 exam(s)",
+    "[03:23:45] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[03:23:45] Searching location 2394",
+    "[03:23:52]   location 2394: 0 exam(s)",
+    "[03:23:52] Columns: []",
+    "[03:23:52] 0 scheduled exam(s) on 21-11-2026",
+    "[03:23:52] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_21-11-2026.xlsx",
+    "[03:23:52] --no-whatsapp: not sending"
+  ]
+}

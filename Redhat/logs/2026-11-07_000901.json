@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-07",
+  "started": "2026-11-07T00:06:02",
+  "columns": [],
+  "rows": {
+    "2093": [],
+    "2337": [],
+    "2394": []
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_07-11-2026.xlsx",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\redhat_daily.py\", line 941, in main\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\redhat_daily.py\", line 877, in send_whatsapp\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\redhat_daily.py\", line 740, in open_whatsapp\nRuntimeError: WhatsApp Web did not load\n",
+  "finished": "2026-11-07T00:09:01",
+  "log": [
+    "[00:06:02] Exam date: Saturday, 07-11-2026",
+    "[00:06:06] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:06:11] Connected to Chrome",
+    "[00:06:11] Clicked the menu (3 lines)",
+    "[00:06:13] Clicked Exam Deliveries",
+    "[00:06:14] Exam Status = Scheduled",
+    "[00:06:16] Time Zone = Asia/Calcutta",
+    "[00:06:17] From date = 07-11-2026",
+    "[00:06:18] To date = 07-11-2026",
+    "[00:06:21] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[00:06:21] Searching location 2093",
+    "[00:06:30]   location 2093: 0 exam(s)",
+    "[00:06:32] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[00:06:32] Searching location 2337",
+    "[00:06:40]   location 2337: 0 exam(s)",
+    "[00:06:43] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[00:06:43] Searching location 2394",
+    "[00:06:51]   location 2394: 0 exam(s)",
+    "[00:06:51] Columns: []",
+    "[00:06:51] 0 scheduled exam(s) on 07-11-2026",
+    "[00:06:52] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_07-11-2026.xlsx",
+    "[00:06:55] Opening https://web.whatsapp.com/ in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:06:59] Waiting for WhatsApp Web to load",
+    "[00:09:01] Screenshot saved: 2026-11-07_000901_whatsapp.png",
+    "[00:09:01] FAILED: WhatsApp Web did not load",
+    "[00:09:01] Screenshot saved: 2026-11-07_000901_error.png"
+  ]
+}

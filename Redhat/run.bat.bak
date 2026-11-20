@@ -1,0 +1,4 @@
+@echo off
+cd /d "%~dp0"
+if exist redhat_daily.py (python redhat_daily.py %*) else (python redhat_daily.pyc %*)
+pause

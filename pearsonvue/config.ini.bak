@@ -1,0 +1,31 @@
+; Settings for pvue_daily.py
+; Keep this file private - it holds the Pearson VUE login.
+
+[chrome]
+path = C:\Program Files\Google\Chrome\Application\chrome.exe
+; port the script uses to control Chrome
+debug_port = 9222
+; yes = at night, close Chrome if it is open without the control port
+; (otherwise the script cannot take control of it)
+close_running_chrome = yes
+
+[pearson]
+url = https://connect.pearsonvue.com/Connect/#/authenticate
+username = yogi
+password = yogesh$2912..
+site_id = 200049986
+; Desktop shortcut whose Chrome profile is used (Pearson VUE + WhatsApp Web)
+shortcut = Advantage pro - Chrome.lnk
+
+[excel]
+; a new file is made for every day: PearsonVUE_Exams_DD-MM-YYYY.xlsx
+output_dir = reports
+
+[whatsapp]
+; chat names exactly as they show in WhatsApp Web - one per line (indented),
+; the Excel file is sent to each of them
+contact = Ranjit sir Advantage pro
+          Team Advantage Pro💐
+; text sent before the Excel file - {date} and {count} are filled in.
+; Leave blank to send only the file.
+message = Pearson VUE exams - {date} ({count} exam(s))

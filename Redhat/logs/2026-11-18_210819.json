@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-18",
+  "started": "2026-11-18T21:07:27",
+  "columns": [
+    {
+      "key": "candidateName",
+      "name": "CANDIDATE NAME"
+    },
+    {
+      "key": "userRhId",
+      "name": "RED HAT ID"
+    },
+    {
+      "key": "candidateEmail",
+      "name": "EMAIL"
+    },
+    {
+      "key": "candidateContactNumber",
+      "name": "CONTACT NUMBER"
+    },
+    {
+      "key": "examCodeName",
+      "name": "EXAM CODE: NAME"
+    },
+    {
+      "key": "eligibilityCode",
+      "name": "ELIGIBILITY CODE"
+    },
+    {
+      "key": "locationName",
+      "name": "LOCATION NAME"
+    },
+    {
+      "key": "examStartDateTime",
+      "name": "EFFECTIVE DATE"
+    },
+    {
+      "key": "statusDisplay",
+      "name": "STATUS"
+    }
+  ],
+  "rows": {
+    "2093": [
+      {
+        "candidateContactNumber": "9940264072",
+        "candidateEmail": "gokulnath297@gmail.com",
+        "candidateName": "GOKULNATH PL",
+        "eligibilityCode": "LMS-2968584",
+        "examCodeName": "EX200V10K: Red Hat Certified System Administrator v10.0",
+        "examStartDateTime": "2026-11-18 18:00 (Asia/Calcutta)",
+        "locationName": "Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+        "statusDisplay": "Scheduled",
+        "userRhId": "gokulnath297"
+      }
+    ],
+    "2337": [],
+    "2394": []
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_18-11-2026.xlsx",
+  "finished": "2026-11-18T21:08:19",
+  "log": [
+    "[21:07:27] Exam date: Wednesday, 18-11-2026",
+    "[21:07:32] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[21:07:41] Connected to Chrome",
+    "[21:07:43] Clicked the menu (3 lines)",
+    "[21:07:45] Clicked Exam Deliveries",
+    "[21:07:46] Exam Status = Scheduled",
+    "[21:07:50] Time Zone = Asia/Calcutta",
+    "[21:07:51] From date = 18-11-2026",
+    "[21:07:52] To date = 18-11-2026",
+    "[21:07:54] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[21:07:54] Searching location 2093",
+    "[21:08:00]   GOKULNATH PL | EX200V10K: Red Hat Certified System Administrator v10.0 | 2026-11-18 18:00 (Asia/Calcutta)",
+    "[21:08:00]   location 2093: 1 exam(s)",
+    "[21:08:03] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[21:08:03] Searching location 2337",
+    "[21:08:09]   location 2337: 0 exam(s)",
+    "[21:08:11] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[21:08:11] Searching location 2394",
+    "[21:08:18]   location 2394: 0 exam(s)",
+    "[21:08:18] Columns: ['CANDIDATE NAME', 'RED HAT ID', 'EMAIL', 'CONTACT NUMBER', 'EXAM CODE: NAME', 'ELIGIBILITY CODE', 'LOCATION NAME', 'EFFECTIVE DATE', 'STATUS']",
+    "[21:08:18] 1 scheduled exam(s) on 18-11-2026",
+    "[21:08:19] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_18-11-2026.xlsx",
+    "[21:08:19] --no-whatsapp: not sending"
+  ]
+}

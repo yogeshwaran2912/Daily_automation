@@ -1,0 +1,143 @@
+{
+  "date": "2026-10-31",
+  "started": "2026-10-31T00:00:07",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "6:00 AM",
+      "Bala Siva",
+      "B",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "6:00 AM",
+      "Ashwin",
+      "Leonard",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "8:15 AM",
+      "Prasanna",
+      "Sridharan",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "11:45 AM",
+      "Aiswarya",
+      "Ganesan",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "11:45 AM",
+      "Barath",
+      "Kumar S",
+      "Splunk",
+      "SPLK-5003",
+      "No"
+    ],
+    [
+      "1:00 PM",
+      "Vijay Pradeep",
+      "Raj",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "2:00 PM",
+      "Shyam",
+      "Baskar",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "3:15 PM",
+      "Saravanakumar",
+      "D",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "4:15 PM",
+      "Shabaz",
+      "Khan Y",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "5:30 PM",
+      "Ramkumar",
+      "K",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "6:30 PM",
+      "Sekar",
+      "Kaliappan",
+      "HPE Certification and Learning",
+      "HPE7-A10",
+      "Yes"
+    ],
+    [
+      "7:45 PM",
+      "Karthickeyan",
+      "M",
+      "Anthropic",
+      "CCDV-F",
+      "No"
+    ],
+    [
+      "9:30 PM",
+      "Gohul",
+      "Krishnan",
+      "Microsoft",
+      "GH-300",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_31-10-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-10-31T00:01:08",
+  "log": [
+    "[00:00:07] Exam date: Saturday, 31-10-2026",
+    "[00:00:11] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:00:23] Connected to Chrome",
+    "[00:00:23] Opening Pearson VUE login page",
+    "[00:00:23] Already logged in",
+    "[00:00:23] Clicked Site Manager",
+    "[00:00:25] Clicked Availability",
+    "[00:00:28] Clicked Roster",
+    "[00:00:30] Set exam date 31-10-2026",
+    "[00:00:34] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[00:00:34] 13 exam(s) on 31-10-2026",
+    "[00:00:34] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_31-10-2026.xlsx",
+    "[00:00:39] Using the open web.whatsapp.com tab",
+    "[00:00:41] Waiting for WhatsApp Web to load",
+    "[00:00:48] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:00:53] File attached, sending",
+    "[00:00:58] Sent PearsonVUE_Exams_31-10-2026.xlsx on WhatsApp",
+    "[00:01:01] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:01:06] File attached, sending",
+    "[00:01:08] Sent PearsonVUE_Exams_31-10-2026.xlsx on WhatsApp"
+  ]
+}

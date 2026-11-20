@@ -1,0 +1,111 @@
+{
+  "date": "2026-10-28",
+  "started": "2026-10-27T23:37:25",
+  "columns": [
+    {
+      "key": "candidateName",
+      "name": "CANDIDATE NAME"
+    },
+    {
+      "key": "userRhId",
+      "name": "RED HAT ID"
+    },
+    {
+      "key": "candidateEmail",
+      "name": "EMAIL"
+    },
+    {
+      "key": "candidateContactNumber",
+      "name": "CONTACT NUMBER"
+    },
+    {
+      "key": "examCodeName",
+      "name": "EXAM CODE: NAME"
+    },
+    {
+      "key": "eligibilityCode",
+      "name": "ELIGIBILITY CODE"
+    },
+    {
+      "key": "locationName",
+      "name": "LOCATION NAME"
+    },
+    {
+      "key": "examStartDateTime",
+      "name": "EFFECTIVE DATE"
+    },
+    {
+      "key": "statusDisplay",
+      "name": "STATUS"
+    }
+  ],
+  "rows": {
+    "2093": [
+      {
+        "candidateContactNumber": "0",
+        "candidateEmail": "rhie-support@redhat.com",
+        "candidateName": "RedHat Certification",
+        "eligibilityCode": "IES-1760454245",
+        "examCodeName": "EX999V9K: Red Hat Certified Test Exam v9",
+        "examStartDateTime": "2026-10-28 19:00 (Asia/Calcutta)",
+        "locationName": "Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+        "statusDisplay": "Scheduled",
+        "userRhId": "rhie-support@redhat.com"
+      },
+      {
+        "candidateContactNumber": "9994028823",
+        "candidateEmail": "annarajan2022@gmail.com",
+        "candidateName": "Annarajan T",
+        "eligibilityCode": "LMS-2925624-RETAKE.1",
+        "examCodeName": "EX380V414K: Advanced System Administrator in OpenShift v4.14",
+        "examStartDateTime": "2026-10-28 10:00 (Asia/Calcutta)",
+        "locationName": "Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+        "statusDisplay": "Scheduled",
+        "userRhId": "annarajan_t"
+      }
+    ],
+    "2337": [
+      {
+        "candidateContactNumber": "7094509467",
+        "candidateEmail": "sskarthi683@gmail.com",
+        "candidateName": "Karthi S",
+        "eligibilityCode": "LMS-2887502",
+        "examCodeName": "EX200V10K: Red Hat Certified System Administrator v10.0",
+        "examStartDateTime": "2026-10-28 14:00 (Asia/Calcutta)",
+        "locationName": "Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+        "statusDisplay": "Scheduled",
+        "userRhId": "sskarthi683@gmail.com"
+      }
+    ],
+    "2394": []
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_28-10-2026.xlsx",
+  "finished": "2026-10-27T23:38:04",
+  "log": [
+    "[23:37:25] Exam date: Wednesday, 28-10-2026",
+    "[23:37:29] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[23:37:32] Connected to Chrome",
+    "[23:37:32] Clicked the menu (3 lines)",
+    "[23:37:34] Clicked Exam Deliveries",
+    "[23:37:35] Exam Status = Scheduled",
+    "[23:37:37] Time Zone = Asia/Calcutta",
+    "[23:37:38] From date = 28-10-2026",
+    "[23:37:39] To date = 28-10-2026",
+    "[23:37:41] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[23:37:41] Searching location 2093",
+    "[23:37:47]   RedHat Certification | EX999V9K: Red Hat Certified Test Exam v9 | 2026-10-28 19:00 (Asia/Calcutta)",
+    "[23:37:47]   Annarajan T | EX380V414K: Advanced System Administrator in OpenShift v4.14 | 2026-10-28 10:00 (Asia/Calcutta)",
+    "[23:37:47]   location 2093: 2 exam(s)",
+    "[23:37:49] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[23:37:49] Searching location 2337",
+    "[23:37:55]   Karthi S | EX200V10K: Red Hat Certified System Administrator v10.0 | 2026-10-28 14:00 (Asia/Calcutta)",
+    "[23:37:55]   location 2337: 1 exam(s)",
+    "[23:37:57] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[23:37:58] Searching location 2394",
+    "[23:38:04]   location 2394: 0 exam(s)",
+    "[23:38:04] Columns: ['CANDIDATE NAME', 'RED HAT ID', 'EMAIL', 'CONTACT NUMBER', 'EXAM CODE: NAME', 'ELIGIBILITY CODE', 'LOCATION NAME', 'EFFECTIVE DATE', 'STATUS']",
+    "[23:38:04] 3 scheduled exam(s) on 28-10-2026",
+    "[23:38:04] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_28-10-2026.xlsx",
+    "[23:38:04] --no-whatsapp: not sending"
+  ]
+}

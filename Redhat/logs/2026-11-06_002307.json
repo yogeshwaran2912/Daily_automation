@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-06",
+  "started": "2026-11-06T00:06:33",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\redhat_daily.py\", line 934, in main\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\redhat_daily.py\", line 898, in with_retry\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\redhat_daily.py\", line 934, in <lambda>\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\redhat_daily.py\", line 629, in scrape_redhat\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\redhat_daily.py\", line 296, in open_chrome\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\redhat_daily.py\", line 232, in attach_driver\nRuntimeError: Could not connect to Chrome\n",
+  "finished": "2026-11-06T00:23:07",
+  "log": [
+    "[00:06:33] Exam date: Friday, 06-11-2026",
+    "[00:06:33] Waiting for the other daily program to finish with Chrome",
+    "[00:11:33] The other daily program is still running - going on anyway",
+    "[00:12:57] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:13:49] Chrome did not answer (try 1/3): no reply",
+    "[00:14:43] Chrome did not answer (try 2/3): no reply",
+    "[00:15:35] Chrome did not answer (try 3/3): no reply",
+    "[00:15:38] Try 1/3 failed: Could not connect to Chrome - trying again",
+    "[00:17:07] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:18:00] Chrome did not answer (try 1/3): no reply",
+    "[00:18:52] Chrome did not answer (try 2/3): no reply",
+    "[00:19:46] Chrome did not answer (try 3/3): no reply",
+    "[00:19:49] Try 2/3 failed: Could not connect to Chrome - trying again",
+    "[00:20:23] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:21:18] Chrome did not answer (try 1/3): no reply",
+    "[00:22:11] Chrome did not answer (try 2/3): no reply",
+    "[00:23:04] Chrome did not answer (try 3/3): no reply",
+    "[00:23:07] FAILED: Could not connect to Chrome"
+  ]
+}

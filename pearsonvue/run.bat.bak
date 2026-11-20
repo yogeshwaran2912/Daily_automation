@@ -1,0 +1,4 @@
+@echo off
+cd /d "%~dp0"
+if exist pvue_daily.py (python pvue_daily.py %*) else (python pvue_daily.pyc %*)
+pause

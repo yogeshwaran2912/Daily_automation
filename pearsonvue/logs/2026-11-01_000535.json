@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-01",
+  "started": "2026-11-01T00:00:55",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_01-11-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-11-01T00:05:35",
+  "log": [
+    "[00:00:55] Exam date: Sunday, 01-11-2026",
+    "[00:01:43] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:03:19] Connected to Chrome",
+    "[00:03:19] Opening Pearson VUE login page",
+    "[00:03:22] Login submitted",
+    "[00:03:43] Clicked Site Manager",
+    "[00:03:45] Clicked Availability",
+    "[00:03:51] Clicked Roster",
+    "[00:03:56] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[00:03:56] 0 exam(s) on 01-11-2026",
+    "[00:03:57] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_01-11-2026.xlsx",
+    "[00:04:07] Using the open web.whatsapp.com tab",
+    "[00:04:14] Waiting for WhatsApp Web to load",
+    "[00:04:40] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:04:46] File attached, sending",
+    "[00:05:10] Sent PearsonVUE_Exams_01-11-2026.xlsx on WhatsApp",
+    "[00:05:20] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:05:33] File attached, sending",
+    "[00:05:35] Sent PearsonVUE_Exams_01-11-2026.xlsx on WhatsApp"
+  ]
+}

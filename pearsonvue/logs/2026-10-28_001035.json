@@ -1,0 +1,116 @@
+{
+  "date": "2026-10-28",
+  "started": "2026-10-28T00:09:39",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "6:00 AM",
+      "PRADEEP",
+      "MUTHU",
+      "American Academy of Financial Management India",
+      "CTEP",
+      "No"
+    ],
+    [
+      "8:00 AM",
+      "Kavitha",
+      "Perumal",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "8:45 AM",
+      "Vasumathi",
+      "Kandasamy",
+      "ACAMS",
+      "CCAS_ENU",
+      "No"
+    ],
+    [
+      "10:15 AM",
+      "Dinesh",
+      "S",
+      "Google Cloud",
+      "PR000309",
+      "No"
+    ],
+    [
+      "2:30 PM",
+      "karthikeyan",
+      "kumaravel",
+      "Indian Testing Board",
+      "ISTQB-CTFL_V4",
+      "No"
+    ],
+    [
+      "2:30 PM",
+      "Murugan",
+      "Subramanian",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "4:00 PM",
+      "Madhusudhanan",
+      "R A",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "4:45 PM",
+      "Rajasukanya",
+      "Velayutham",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "6:15 PM",
+      "Gowsalya",
+      "Ganesan",
+      "Anthropic",
+      "CCDV-F",
+      "No"
+    ],
+    [
+      "7:00 PM",
+      "Madhan",
+      "Gopalakrishnan",
+      "Broadcom",
+      "3V0-22.25",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_28-10-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-10-28T00:10:35",
+  "log": [
+    "[00:09:39] Exam date: Wednesday, 28-10-2026",
+    "[00:09:42] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:09:45] Connected to Chrome",
+    "[00:09:45] Opening Pearson VUE login page",
+    "[00:09:47] Login submitted",
+    "[00:10:07] Clicked Site Manager",
+    "[00:10:09] Clicked Availability",
+    "[00:10:15] Clicked Roster",
+    "[00:10:18] Set exam date 28-10-2026",
+    "[00:10:21] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[00:10:21] 10 exam(s) on 28-10-2026",
+    "[00:10:21] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_28-10-2026.xlsx",
+    "[00:10:25] Using the open web.whatsapp.com tab",
+    "[00:10:26] Waiting for WhatsApp Web to load",
+    "[00:10:27] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:10:33] File attached, sending",
+    "[00:10:35] Sent PearsonVUE_Exams_28-10-2026.xlsx on WhatsApp"
+  ]
+}

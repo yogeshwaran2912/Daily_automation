@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-27",
+  "started": "2026-10-27T23:35:45",
+  "columns": [
+    {
+      "key": "candidateName",
+      "name": "CANDIDATE NAME"
+    },
+    {
+      "key": "userRhId",
+      "name": "RED HAT ID"
+    },
+    {
+      "key": "candidateEmail",
+      "name": "EMAIL"
+    },
+    {
+      "key": "candidateContactNumber",
+      "name": "CONTACT NUMBER"
+    },
+    {
+      "key": "examCodeName",
+      "name": "EXAM CODE: NAME"
+    },
+    {
+      "key": "eligibilityCode",
+      "name": "ELIGIBILITY CODE"
+    },
+    {
+      "key": "locationName",
+      "name": "LOCATION NAME"
+    },
+    {
+      "key": "examStartDateTime",
+      "name": "EFFECTIVE DATE"
+    },
+    {
+      "key": "statusDisplay",
+      "name": "STATUS"
+    }
+  ],
+  "rows": {
+    "2093": [],
+    "2337": [],
+    "2394": []
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_27-10-2026.xlsx",
+  "finished": "2026-10-27T23:37:00",
+  "log": [
+    "[23:35:45] Exam date: Tuesday, 27-10-2026",
+    "[23:35:49] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[23:35:56] Connected to Chrome",
+    "[23:35:56] Clicked the menu (3 lines)",
+    "[23:35:57] Clicked Exam Deliveries",
+    "[23:35:58] Exam Status = Scheduled",
+    "[23:36:00] Time Zone = Asia/Calcutta",
+    "[23:36:01] From date = 27-10-2026",
+    "[23:36:02] To date = 27-10-2026",
+    "[23:36:04] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[23:36:04] Searching location 2093",
+    "[23:36:07]   skipped (other location): Karthi S | Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[23:36:07]   location 2093: 0 exam(s)",
+    "[23:36:08] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[23:36:09] Searching location 2337",
+    "[23:36:30]   skipped (other date): Karthi S | 2026-10-28 14:00 (Asia/Calcutta)",
+    "[23:36:30]   location 2337: 0 exam(s)",
+    "[23:36:32] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[23:36:34] Searching location 2394",
+    "[23:37:00]   skipped (other location): Karthi S | Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[23:37:00]   location 2394: 0 exam(s)",
+    "[23:37:00] Columns: ['CANDIDATE NAME', 'RED HAT ID', 'EMAIL', 'CONTACT NUMBER', 'EXAM CODE: NAME', 'ELIGIBILITY CODE', 'LOCATION NAME', 'EFFECTIVE DATE', 'STATUS']",
+    "[23:37:00] 0 scheduled exam(s) on 27-10-2026",
+    "[23:37:00] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_27-10-2026.xlsx",
+    "[23:37:00] --no-whatsapp: not sending"
+  ]
+}

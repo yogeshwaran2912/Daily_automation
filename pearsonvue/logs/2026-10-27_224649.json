@@ -1,0 +1,103 @@
+{
+  "date": "2026-10-27",
+  "started": "2026-10-27T22:46:26",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "7:30 AM",
+      "Daniel Britto",
+      "Pappuraj",
+      "ACAMS",
+      "CGSS_ENU2",
+      "No"
+    ],
+    [
+      "10:30 AM",
+      "Sreevidya",
+      "Hariharasubramanian",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "11:00 AM",
+      "Farook Hussain",
+      "S",
+      "Microsoft",
+      "GH-300",
+      "No"
+    ],
+    [
+      "12:45 PM",
+      "Mohamed",
+      "Safer",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "2:30 PM",
+      "MOSEKEERAN",
+      "Palaninathan",
+      "ServiceNow",
+      "CIS.DF",
+      "No"
+    ],
+    [
+      "3:00 PM",
+      "Ebenezer Manoj",
+      "Mathew Murali",
+      "Microsoft",
+      "GH-300",
+      "No"
+    ],
+    [
+      "5:00 PM",
+      "MOHAN BABU",
+      "SUBRAMANIAM",
+      "Microsoft",
+      "DP-700",
+      "No"
+    ],
+    [
+      "7:15 PM",
+      "Pratheep",
+      "Ravivarma",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "9:30 PM",
+      "MOHAMMED NASHITH",
+      "HUSSAIN T",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_27-10-2026.xlsx",
+  "finished": "2026-10-27T22:46:49",
+  "log": [
+    "[22:46:26] Exam date: Tuesday, 27-10-2026",
+    "[22:46:32] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[22:46:36] Connected to Chrome",
+    "[22:46:36] Opening Pearson VUE login page",
+    "[22:46:36] Already logged in",
+    "[22:46:37] Clicked Site Manager",
+    "[22:46:39] Clicked Availability",
+    "[22:46:41] Clicked Roster",
+    "[22:46:45] Set exam date 27-10-2026",
+    "[22:46:48] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[22:46:48] 9 exam(s) on 27-10-2026",
+    "[22:46:49] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_27-10-2026.xlsx",
+    "[22:46:49] --no-whatsapp: not sending"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "date": "2026-10-29",
+  "started": "2026-10-29T00:00:12",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "6:00 AM",
+      "PRIYANKA",
+      "MUKHERJEE",
+      "Data Security Council of India (DSCI)",
+      "DCPP-01",
+      "No"
+    ],
+    [
+      "9:00 AM",
+      "Arokya Dass",
+      "K",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "10:45 AM",
+      "Vijay",
+      "Gokulakrishnan",
+      "HPE Certification and Learning",
+      "HPE6-A78",
+      "Yes"
+    ],
+    [
+      "11:30 AM",
+      "Syed Zabiullah",
+      "k",
+      "ServiceNow",
+      "CIS.CSM",
+      "No"
+    ],
+    [
+      "2:00 PM",
+      "Dhanya mitra",
+      "Periyasamy",
+      "CyberArk",
+      "PAM-DEF",
+      "No"
+    ],
+    [
+      "4:15 PM",
+      "Priyadarshini",
+      "Murugan",
+      "Amazon Web Services",
+      "AIF-C01",
+      "No"
+    ],
+    [
+      "6:00 PM",
+      "EJAY",
+      "RJ",
+      "Salesforce",
+      "Data-Con-101",
+      "No"
+    ],
+    [
+      "8:15 PM",
+      "SUBRAMANYAM",
+      "R",
+      "Google Cloud",
+      "PR000309",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_29-10-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-10-29T00:01:11",
+  "log": [
+    "[00:00:12] Exam date: Thursday, 29-10-2026",
+    "[00:00:17] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:00:40] Connected to Chrome",
+    "[00:00:40] Opening Pearson VUE login page",
+    "[00:00:41] Already logged in",
+    "[00:00:41] Clicked Site Manager",
+    "[00:00:43] Clicked Availability",
+    "[00:00:45] Clicked Roster",
+    "[00:00:48] Set exam date 29-10-2026",
+    "[00:00:51] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[00:00:51] 8 exam(s) on 29-10-2026",
+    "[00:00:52] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_29-10-2026.xlsx",
+    "[00:00:57] Using the open web.whatsapp.com tab",
+    "[00:00:58] Waiting for WhatsApp Web to load",
+    "[00:01:01] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:01:07] File attached, sending",
+    "[00:01:11] Sent PearsonVUE_Exams_29-10-2026.xlsx on WhatsApp"
+  ]
+}

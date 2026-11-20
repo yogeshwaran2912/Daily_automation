@@ -1,0 +1,111 @@
+{
+  "date": "2026-10-28",
+  "started": "2026-10-27T22:47:11",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "6:00 AM",
+      "PRADEEP",
+      "MUTHU",
+      "American Academy of Financial Management India",
+      "CTEP",
+      "No"
+    ],
+    [
+      "8:00 AM",
+      "Kavitha",
+      "Perumal",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "8:45 AM",
+      "Vasumathi",
+      "Kandasamy",
+      "ACAMS",
+      "CCAS_ENU",
+      "No"
+    ],
+    [
+      "10:15 AM",
+      "Dinesh",
+      "S",
+      "Google Cloud",
+      "PR000309",
+      "No"
+    ],
+    [
+      "2:30 PM",
+      "karthikeyan",
+      "kumaravel",
+      "Indian Testing Board",
+      "ISTQB-CTFL_V4",
+      "No"
+    ],
+    [
+      "2:30 PM",
+      "Murugan",
+      "Subramanian",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "4:00 PM",
+      "Madhusudhanan",
+      "R A",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "4:45 PM",
+      "Rajasukanya",
+      "Velayutham",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "6:15 PM",
+      "Gowsalya",
+      "Ganesan",
+      "Anthropic",
+      "CCDV-F",
+      "No"
+    ],
+    [
+      "7:00 PM",
+      "Madhan",
+      "Gopalakrishnan",
+      "Broadcom",
+      "3V0-22.25",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_28-10-2026.xlsx",
+  "finished": "2026-10-27T22:47:34",
+  "log": [
+    "[22:47:11] Exam date: Wednesday, 28-10-2026",
+    "[22:47:15] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[22:47:23] Connected to Chrome",
+    "[22:47:23] Opening Pearson VUE login page",
+    "[22:47:23] Already logged in",
+    "[22:47:23] Clicked Site Manager",
+    "[22:47:25] Clicked Availability",
+    "[22:47:28] Clicked Roster",
+    "[22:47:30] Set exam date 28-10-2026",
+    "[22:47:34] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[22:47:34] 10 exam(s) on 28-10-2026",
+    "[22:47:34] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_28-10-2026.xlsx",
+    "[22:47:34] --no-whatsapp: not sending"
+  ]
+}

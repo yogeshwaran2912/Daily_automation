@@ -1,0 +1,152 @@
+{
+  "date": "2026-11-21",
+  "started": "2026-11-20T03:25:34",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "6:00 AM",
+      "Anmol",
+      "Rajeshkumar",
+      "Microsoft",
+      "DP-700",
+      "No"
+    ],
+    [
+      "6:00 AM",
+      "SRIDHARAN",
+      "T",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "8:45 AM",
+      "Vijay",
+      "Athithya V",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "9:45 AM",
+      "Sathish Kumar",
+      "Devendiran",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "12:00 PM",
+      "Krishnapriya",
+      "Rajasekaran",
+      "ServiceNow",
+      "CPOA",
+      "No"
+    ],
+    [
+      "12:00 PM",
+      "Krishnamohan",
+      "S",
+      "Amazon Web Services",
+      "CLF-C02",
+      "No"
+    ],
+    [
+      "1:30 PM",
+      "Sudharamani",
+      "G",
+      "ServiceNow",
+      "CIS.RC",
+      "No"
+    ],
+    [
+      "1:45 PM",
+      "Jawahar",
+      "K",
+      "Anthropic",
+      "CCAR-P",
+      "No"
+    ],
+    [
+      "3:00 PM",
+      "marudhavanan",
+      "karthikesan",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "4:00 PM",
+      "Ravichandran",
+      "S",
+      "Anthropic",
+      "CCDV-F",
+      "No"
+    ],
+    [
+      "5:15 PM",
+      "Pandiaraja",
+      "Selvaraj",
+      "Microsoft",
+      "AB-731",
+      "No"
+    ],
+    [
+      "6:15 PM",
+      "Bharath",
+      "B",
+      "Salesforce",
+      "AI-201",
+      "No"
+    ],
+    [
+      "7:30 PM",
+      "Palani Yoganand",
+      "Gopal",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "8:30 PM",
+      "Kamal",
+      "R",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "9:45 PM",
+      "Lakshmi Narayanan",
+      "Nagarajan",
+      "Microsoft",
+      "AI-103",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_21-11-2026.xlsx",
+  "finished": "2026-11-20T03:26:03",
+  "log": [
+    "[03:25:34] Exam date: Saturday, 21-11-2026",
+    "[03:25:38] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[03:25:41] Connected to Chrome",
+    "[03:25:41] Opening Pearson VUE login page",
+    "[03:25:46] Login page changed while typing (the auto-login extension) - waiting for it (1/3)",
+    "[03:25:48] Logged in (by the auto-login extension)",
+    "[03:25:49] Clicked Site Manager",
+    "[03:25:55] Clicked Availability",
+    "[03:25:57] Clicked Roster",
+    "[03:26:00] Set exam date 21-11-2026",
+    "[03:26:03] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[03:26:03] 15 exam(s) on 21-11-2026",
+    "[03:26:03] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_21-11-2026.xlsx",
+    "[03:26:03] --no-whatsapp: not sending"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "date": "2026-10-30",
+  "started": "2026-10-30T00:34:46",
+  "columns": [
+    {
+      "key": "candidateName",
+      "name": "CANDIDATE NAME"
+    },
+    {
+      "key": "userRhId",
+      "name": "RED HAT ID"
+    },
+    {
+      "key": "candidateEmail",
+      "name": "EMAIL"
+    },
+    {
+      "key": "candidateContactNumber",
+      "name": "CONTACT NUMBER"
+    },
+    {
+      "key": "examCodeName",
+      "name": "EXAM CODE: NAME"
+    },
+    {
+      "key": "eligibilityCode",
+      "name": "ELIGIBILITY CODE"
+    },
+    {
+      "key": "locationName",
+      "name": "LOCATION NAME"
+    },
+    {
+      "key": "examStartDateTime",
+      "name": "EFFECTIVE DATE"
+    },
+    {
+      "key": "statusDisplay",
+      "name": "STATUS"
+    }
+  ],
+  "rows": {
+    "2093": [
+      {
+        "candidateContactNumber": "9940354610",
+        "candidateEmail": "muizur.f@gmail.com",
+        "candidateName": "Muizur Rahiman",
+        "eligibilityCode": "LMS-2930661",
+        "examCodeName": "EX200V10K: Red Hat Certified System Administrator v10.0",
+        "examStartDateTime": "2026-10-30 18:00 (Asia/Calcutta)",
+        "locationName": "Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+        "statusDisplay": "Scheduled",
+        "userRhId": "muizur.f@gmail.com"
+      }
+    ],
+    "2337": [
+      {
+        "candidateContactNumber": "9940410002",
+        "candidateEmail": "tgkarthikeyan@gmail.com",
+        "candidateName": "Karthikeyan Govindan",
+        "eligibilityCode": "LMS-2967134",
+        "examCodeName": "EX280V418K: System Administrator in OpenShift v4.18",
+        "examStartDateTime": "2026-10-30 18:45 (Asia/Calcutta)",
+        "locationName": "Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+        "statusDisplay": "Scheduled",
+        "userRhId": "tgkarthikeyan"
+      }
+    ],
+    "2394": [
+      {
+        "candidateContactNumber": "9003818155",
+        "candidateEmail": "duraivelu.santh@hcltech.com",
+        "candidateName": "Duraivelu Santhalingam",
+        "eligibilityCode": "LMS-2921011",
+        "examCodeName": "EX200V10K: Red Hat Certified System Administrator v10.0",
+        "examStartDateTime": "2026-10-30 12:30 (Asia/Calcutta)",
+        "locationName": "Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+        "statusDisplay": "Scheduled",
+        "userRhId": "duraivelu.santh@hcltech.com"
+      }
+    ]
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_30-10-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-10-30T00:35:58",
+  "log": [
+    "[00:34:46] Exam date: Friday, 30-10-2026",
+    "[00:34:51] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:35:00] Connected to Chrome",
+    "[00:35:00] Clicked the menu (3 lines)",
+    "[00:35:02] Clicked Exam Deliveries",
+    "[00:35:03] Exam Status = Scheduled",
+    "[00:35:11] Time Zone = Asia/Calcutta",
+    "[00:35:12] From date = 30-10-2026",
+    "[00:35:13] To date = 30-10-2026",
+    "[00:35:14] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[00:35:15] Searching location 2093",
+    "[00:35:21]   Muizur Rahiman | EX200V10K: Red Hat Certified System Administrator v10.0 | 2026-10-30 18:00 (Asia/Calcutta)",
+    "[00:35:21]   location 2093: 1 exam(s)",
+    "[00:35:23] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[00:35:23] Searching location 2337",
+    "[00:35:29]   Karthikeyan Govindan | EX280V418K: System Administrator in OpenShift v4.18 | 2026-10-30 18:45 (Asia/Calcutta)",
+    "[00:35:29]   location 2337: 1 exam(s)",
+    "[00:35:31] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[00:35:31] Searching location 2394",
+    "[00:35:38]   Duraivelu Santhalingam | EX200V10K: Red Hat Certified System Administrator v10.0 | 2026-10-30 12:30 (Asia/Calcutta)",
+    "[00:35:38]   location 2394: 1 exam(s)",
+    "[00:35:38] Columns: ['CANDIDATE NAME', 'RED HAT ID', 'EMAIL', 'CONTACT NUMBER', 'EXAM CODE: NAME', 'ELIGIBILITY CODE', 'LOCATION NAME', 'EFFECTIVE DATE', 'STATUS']",
+    "[00:35:38] 3 scheduled exam(s) on 30-10-2026",
+    "[00:35:38] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_30-10-2026.xlsx",
+    "[00:35:41] Using the open web.whatsapp.com tab",
+    "[00:35:43] Waiting for WhatsApp Web to load",
+    "[00:35:48] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:35:54] File attached, sending",
+    "[00:35:58] Sent RedHat_Exams_30-10-2026.xlsx on WhatsApp"
+  ]
+}

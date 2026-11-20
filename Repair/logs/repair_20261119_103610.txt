@@ -1,0 +1,42 @@
+[10:36:10] Repair tool --quick - C:\Users\ADV PRO\Desktop\Automation\Daily_automation
+
+[10:36:10] == Stopping the automation if it is stuck
+[10:36:19]    OK      no automation program was running
+
+[10:36:19] == Locks
+[10:36:19]    OK      no Chrome turn lock
+
+[10:36:19] == Cleaning temporary files
+[10:36:19]    FIXED   1 temporary item(s) removed
+
+[10:36:19] == Python and packages
+[10:36:19]    OK      'py -3.11' = Python 3.11.5
+[10:36:21]    OK      'py -3.11' has all packages for pearsonvue
+[10:36:22]    OK      'py -3.11' has all packages for Redhat
+[10:36:22]    OK      'python' = Python 3.15.2
+[10:36:23]    OK      'python' has all packages for pearsonvue
+[10:36:23]    OK      'python' has all packages for Redhat
+
+[10:36:23] == .bat launchers (.pyc Python version)
+[10:36:24]    OK      every .bat starts its .pyc with the right Python
+
+[10:36:24] == Program files
+[10:36:24]    ...     no good copy saved yet (menu 3) - broken files can only be reported
+[10:36:24]    OK      program files are fine
+
+[10:36:24] == config.ini, Excel file, Chrome
+[10:36:24]    OK      pearsonvue\config.ini reads fine
+[10:36:24]    OK      Redhat\config.ini reads fine
+[10:36:24]    OK      automation Chrome (port 9222) answers
+
+[10:36:24] == Windows Task Scheduler
+[10:36:30]    OK      task 'PearsonVUE Daily 12AM' is on - last run 11/19/2026 00:00:30 result 0x0 OK
+[10:36:30]    OK      task 'RedHat Daily 1206AM' is on - last run 11/19/2026 00:06:36 result 0xC000013A was stopped / window closed
+
+[10:36:30] == Saving the good copy
+[10:36:50]    FIXED   good copy saved (25 files, incl. scheduled tasks) in Repair\good_copy
+
+[10:36:50] ======================================================================
+[10:36:50] FIXED: 2    PROBLEMS LEFT: 0
+[10:36:50] Everything is fine - the automation can run.
+[10:36:50] Log: C:\Users\ADV PRO\Desktop\Automation\Daily_automation\Repair\logs\repair_20261119_103610.txt

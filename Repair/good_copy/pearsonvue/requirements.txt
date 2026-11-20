@@ -1,0 +1,8 @@
+# Packages needed to run pvue_daily.py (tested with Python 3.11)
+# Install with:  python -m pip install -r requirements.txt
+
+# Controls Chrome (Pearson VUE roster + WhatsApp Web)
+selenium>=4.11,<5
+
+# Writes the Excel file
+openpyxl>=3.1,<4

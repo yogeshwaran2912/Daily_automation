@@ -1,0 +1,5 @@
+@echo off
+rem Test: make today's Excel file only, do not send on WhatsApp
+cd /d "%~dp0"
+if exist pvue_daily.py (python pvue_daily.py --no-whatsapp %*) else (python pvue_daily.pyc --no-whatsapp %*)
+pause

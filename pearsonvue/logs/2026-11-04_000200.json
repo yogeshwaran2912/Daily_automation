@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-04",
+  "started": "2026-11-04T00:00:14",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "8:15 AM",
+      "Bhavani",
+      "Srinivasan",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "11:30 AM",
+      "Tamilarasan",
+      "K",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "1:15 PM",
+      "Santhosh",
+      "C",
+      "Microsoft",
+      "AI-103",
+      "No"
+    ],
+    [
+      "4:00 PM",
+      "Ineavan",
+      "M",
+      "Amazon Web Services",
+      "AIF-C01",
+      "No"
+    ],
+    [
+      "4:30 PM",
+      "Ajay",
+      "Rajan",
+      "Microsoft",
+      "GH-300",
+      "No"
+    ],
+    [
+      "6:00 PM",
+      "VARATHA RAJU",
+      "SKV",
+      "Microsoft",
+      "AI-300",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_04-11-2026.xlsx",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\pvue_daily.py\", line 856, in main\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\pvue_daily.py\", line 799, in send_whatsapp\nRuntimeError: WhatsApp not sent to: Ranjit sir Advantage pro, Team Advantage Pro💐\n",
+  "finished": "2026-11-04T00:02:00",
+  "log": [
+    "[00:00:14] Exam date: Wednesday, 04-11-2026",
+    "[00:00:19] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:00:53] Connected to Chrome",
+    "[00:00:53] Opening Pearson VUE login page",
+    "[00:00:54] Already logged in",
+    "[00:00:56] Clicked Site Manager",
+    "[00:01:00] Clicked Availability",
+    "[00:01:02] Clicked Roster",
+    "[00:01:05] Set exam date 04-11-2026",
+    "[00:01:08] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[00:01:08] 6 exam(s) on 04-11-2026",
+    "[00:01:08] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_04-11-2026.xlsx",
+    "[00:01:14] Using the open web.whatsapp.com tab",
+    "[00:01:17] Waiting for WhatsApp Web to load",
+    "[00:01:31] FAILED to send to 'Ranjit sir Advantage pro': Message: stale element reference: stale element not found in the current frame\n  (Session info: chrome=130.0.6723.119); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception\nStacktrace:\n\tGetHandleVerifier [0x00007FF621C238A5+3004357]\n\t(No symbol) [0x00007FF6218B9970]\n\t(No symbol) [0x00007FF62176582A]\n\t(No symbol) [0x00007FF62176C2E2]\n\t(No symbol) [0x00007FF62176E94F]\n\t(No symbol) [0x00007FF6217FCD20]\n\t(No symbol) [0x00007FF6217DBBDA]\n\t(No symbol) [0x00007FF6217FBA4C]\n\t(No symbol) [0x00007FF6217DB983]\n\t(No symbol) [0x00007FF6217A7628]\n\t(No symbol) [0x00007FF6217A8791]\n\tGetHandleVerifier [0x00007FF621C4A00D+3161901]\n\tGetHandleVerifier [0x00007FF621C9E060+3506048]\n\tGetHandleVerifier [0x00007FF621C9400D+3465005]\n\tGetHandleVerifier [0x00007FF621A10EEB+830987]\n\t(No symbol) [0x00007FF6218C467F]\n\t(No symbol) [0x00007FF6218C09D4]\n\t(No symbol) [0x00007FF6218C0B6D]\n\t(No symbol) [0x00007FF6218B0149]\n\tBaseThreadInitThunk [0x00007FFEB7167374+20]\n\tRtlUserThreadStart [0x00007FFEB739CC91+33]\n",
+    "[00:02:00] Screenshot saved: 2026-11-04_000200_whatsapp_chat.png",
+    "[00:02:00] FAILED to send to 'Team Advantage Pro💐': WhatsApp chat 'Team Advantage Pro💐' not found",
+    "[00:02:00] FAILED: WhatsApp not sent to: Ranjit sir Advantage pro, Team Advantage Pro💐",
+    "[00:02:00] Screenshot saved: 2026-11-04_000200_error.png"
+  ]
+}

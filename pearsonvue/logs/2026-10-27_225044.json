@@ -1,0 +1,108 @@
+{
+  "date": "2026-10-27",
+  "started": "2026-10-27T22:50:10",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "7:30 AM",
+      "Daniel Britto",
+      "Pappuraj",
+      "ACAMS",
+      "CGSS_ENU2",
+      "No"
+    ],
+    [
+      "10:30 AM",
+      "Sreevidya",
+      "Hariharasubramanian",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "11:00 AM",
+      "Farook Hussain",
+      "S",
+      "Microsoft",
+      "GH-300",
+      "No"
+    ],
+    [
+      "12:45 PM",
+      "Mohamed",
+      "Safer",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "2:30 PM",
+      "MOSEKEERAN",
+      "Palaninathan",
+      "ServiceNow",
+      "CIS.DF",
+      "No"
+    ],
+    [
+      "3:00 PM",
+      "Ebenezer Manoj",
+      "Mathew Murali",
+      "Microsoft",
+      "GH-300",
+      "No"
+    ],
+    [
+      "5:00 PM",
+      "MOHAN BABU",
+      "SUBRAMANIAM",
+      "Microsoft",
+      "DP-700",
+      "No"
+    ],
+    [
+      "7:15 PM",
+      "Pratheep",
+      "Ravivarma",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "9:30 PM",
+      "MOHAMMED NASHITH",
+      "HUSSAIN T",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_27-10-2026.xlsx",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\pvue_daily.py\", line 712, in main\n    send_whatsapp(cfg, date, path, len(rows))\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\pvue_daily.py\", line 679, in send_whatsapp\n    send_file(driver, path)\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\pvue_daily.py\", line 646, in send_file\n    raise RuntimeError(\"WhatsApp document upload box not found\")\nRuntimeError: WhatsApp document upload box not found\n",
+  "finished": "2026-10-27T22:50:44",
+  "log": [
+    "[22:50:10] Exam date: Tuesday, 27-10-2026",
+    "[22:50:14] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[22:50:20] Connected to Chrome",
+    "[22:50:20] Opening Pearson VUE login page",
+    "[22:50:20] Already logged in",
+    "[22:50:21] Clicked Site Manager",
+    "[22:50:23] Clicked Availability",
+    "[22:50:25] Clicked Roster",
+    "[22:50:28] Set exam date 27-10-2026",
+    "[22:50:32] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[22:50:32] 9 exam(s) on 27-10-2026",
+    "[22:50:32] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_27-10-2026.xlsx",
+    "[22:50:36] Using the open web.whatsapp.com tab",
+    "[22:50:38] Waiting for WhatsApp Web to load",
+    "[22:50:39] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[22:50:44] FAILED: WhatsApp document upload box not found",
+    "[22:50:44] Screenshot saved: 2026-10-27_225044_error.png"
+  ]
+}
