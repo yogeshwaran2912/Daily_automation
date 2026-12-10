@@ -1,0 +1,167 @@
+{
+  "date": "2026-11-21",
+  "started": "2026-11-21T00:00:22",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "6:00 AM",
+      "Anmol",
+      "Rajeshkumar",
+      "Microsoft",
+      "DP-700",
+      "No"
+    ],
+    [
+      "6:00 AM",
+      "SRIDHARAN",
+      "T",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "8:00 AM",
+      "CIBI",
+      "C",
+      "Amazon Web Services",
+      "CLF-C02",
+      "No"
+    ],
+    [
+      "8:45 AM",
+      "Vijay",
+      "Athithya V",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "9:45 AM",
+      "Sathish Kumar",
+      "Devendiran",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "12:00 PM",
+      "Krishnapriya",
+      "Rajasekaran",
+      "ServiceNow",
+      "CPOA",
+      "No"
+    ],
+    [
+      "12:00 PM",
+      "Krishnamohan",
+      "S",
+      "Amazon Web Services",
+      "CLF-C02",
+      "No"
+    ],
+    [
+      "1:30 PM",
+      "Sudharamani",
+      "G",
+      "ServiceNow",
+      "CIS.RC",
+      "No"
+    ],
+    [
+      "1:45 PM",
+      "Jawahar",
+      "K",
+      "Anthropic",
+      "CCAR-P",
+      "No"
+    ],
+    [
+      "3:00 PM",
+      "marudhavanan",
+      "karthikesan",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "4:00 PM",
+      "Ravichandran",
+      "S",
+      "Anthropic",
+      "CCDV-F",
+      "No"
+    ],
+    [
+      "5:15 PM",
+      "Pandiaraja",
+      "Selvaraj",
+      "Microsoft",
+      "AB-731",
+      "No"
+    ],
+    [
+      "6:15 PM",
+      "Bharath",
+      "B",
+      "Salesforce",
+      "AI-201",
+      "No"
+    ],
+    [
+      "7:30 PM",
+      "Palani Yoganand",
+      "Gopal",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "8:30 PM",
+      "Kamal",
+      "R",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "9:45 PM",
+      "Lakshmi Narayanan",
+      "Nagarajan",
+      "Microsoft",
+      "AI-103",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_21-11-2026.xlsx",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\pvue_daily.py\", line 881, in main\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\pvue_daily.py\", line 824, in send_whatsapp\nRuntimeError: WhatsApp not sent to: Ranjit sir Advantage pro\n",
+  "finished": "2026-11-21T00:10:02",
+  "log": [
+    "[00:00:22] Exam date: Saturday, 21-11-2026",
+    "[00:00:42] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:01:22] Connected to Chrome",
+    "[00:01:22] Opening Pearson VUE login page",
+    "[00:01:29] Login submitted",
+    "[00:01:50] Clicked Site Manager",
+    "[00:01:52] Clicked Availability",
+    "[00:01:58] Clicked Roster",
+    "[00:02:04] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[00:02:04] 16 exam(s) on 21-11-2026",
+    "[00:02:04] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_21-11-2026.xlsx",
+    "[00:02:29] Opening https://web.whatsapp.com/ in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:02:36] Waiting for WhatsApp Web to load",
+    "[00:04:15] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:05:26] FAILED to send to 'Ranjit sir Advantage pro': 'Document' not found in the WhatsApp attach menu",
+    "[00:05:58] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:08:28] File attached, sending",
+    "[00:10:01] Sent PearsonVUE_Exams_21-11-2026.xlsx on WhatsApp",
+    "[00:10:01] FAILED: WhatsApp not sent to: Ranjit sir Advantage pro",
+    "[00:10:02] Screenshot saved: 2026-11-21_001001_error.png"
+  ]
+}

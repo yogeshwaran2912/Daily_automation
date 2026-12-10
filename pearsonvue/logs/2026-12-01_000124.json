@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-01",
+  "started": "2026-12-01T00:00:15",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "6:00 AM",
+      "Velvizhi",
+      "Kothandaraman",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "7:45 AM",
+      "Vijaya Kumar S",
+      ".",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "8:15 AM",
+      "SRIKUMARAN",
+      "SAKTHIVEL",
+      "Indian Testing Board",
+      "ISTQB-CTFL_V4",
+      "No"
+    ],
+    [
+      "10:00 AM",
+      "Purushothaman",
+      "Gopalakrishnan",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "10:00 AM",
+      "Deepak",
+      "Kannan",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "12:15 PM",
+      "Anand",
+      "Thukkaram",
+      "ServiceNow",
+      "CIS.DF",
+      "No"
+    ],
+    [
+      "12:30 PM",
+      "Vignesh",
+      "Babu",
+      "Microsoft",
+      "AB-100",
+      "No"
+    ],
+    [
+      "2:15 PM",
+      "Austin Daniel",
+      "Rajasekaran",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "4:30 PM",
+      "Shankar",
+      "Agni",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "6:30 PM",
+      "Vinothkumar",
+      "S",
+      "Palo Alto Networks, Inc.",
+      "SecOps-Pro",
+      "No"
+    ],
+    [
+      "6:45 PM",
+      "Karthikk Raja S",
+      ".",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "8:00 PM",
+      "Kumaresan",
+      "Mohan",
+      "Amazon Web Services",
+      "ME1-C02",
+      "No"
+    ],
+    [
+      "9:00 PM",
+      "Karthikk Raja S",
+      ".",
+      "Anthropic",
+      "CCDV-F",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_01-12-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-12-01T00:01:24",
+  "log": [
+    "[00:00:15] Exam date: Tuesday, 01-12-2026",
+    "[00:00:19] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:00:33] Connected to Chrome",
+    "[00:00:33] Opening Pearson VUE login page",
+    "[00:00:33] Already logged in",
+    "[00:00:34] Clicked Site Manager",
+    "[00:00:36] Clicked Availability",
+    "[00:00:38] Clicked Roster",
+    "[00:00:41] Set exam date 01-12-2026",
+    "[00:00:44] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[00:00:44] 13 exam(s) on 01-12-2026",
+    "[00:00:45] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_01-12-2026.xlsx",
+    "[00:00:51] Using the open web.whatsapp.com tab",
+    "[00:00:53] Waiting for WhatsApp Web to load",
+    "[00:00:57] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:01:02] File attached, sending",
+    "[00:01:07] Sent PearsonVUE_Exams_01-12-2026.xlsx on WhatsApp",
+    "[00:01:10] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:01:19] File attached, sending",
+    "[00:01:21] Sent PearsonVUE_Exams_01-12-2026.xlsx on WhatsApp"
+  ]
+}

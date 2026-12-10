@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-30",
+  "started": "2026-11-30T00:01:40",
+  "columns": [
+    {
+      "key": "candidateName",
+      "name": "CANDIDATE NAME"
+    },
+    {
+      "key": "userRhId",
+      "name": "RED HAT ID"
+    },
+    {
+      "key": "candidateEmail",
+      "name": "EMAIL"
+    },
+    {
+      "key": "candidateContactNumber",
+      "name": "CONTACT NUMBER"
+    },
+    {
+      "key": "examCodeName",
+      "name": "EXAM CODE: NAME"
+    },
+    {
+      "key": "eligibilityCode",
+      "name": "ELIGIBILITY CODE"
+    },
+    {
+      "key": "locationName",
+      "name": "LOCATION NAME"
+    },
+    {
+      "key": "examStartDateTime",
+      "name": "EFFECTIVE DATE"
+    },
+    {
+      "key": "statusDisplay",
+      "name": "STATUS"
+    }
+  ],
+  "rows": {
+    "2093": [
+      {
+        "candidateContactNumber": "9886422204",
+        "candidateEmail": "sudha.sivaprakasam@gmail.com",
+        "candidateName": "sudha sivaprakasam",
+        "eligibilityCode": "LMS-3025099-RETAKE.1",
+        "examCodeName": "EX280V418K: System Administrator in OpenShift v4.18",
+        "examStartDateTime": "2026-11-30 13:30 (Asia/Calcutta)",
+        "locationName": "Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+        "statusDisplay": "Scheduled",
+        "userRhId": "sudha1985"
+      }
+    ],
+    "2337": [],
+    "2394": [
+      {
+        "candidateContactNumber": "8124154136",
+        "candidateEmail": "ashopal1@in.ibm.com",
+        "candidateName": "Ashok kumar Palanivel",
+        "eligibilityCode": "RHLS-608637-RETAKE.1",
+        "examCodeName": "EX316V418K: Specialist in OpenShift Virtualization V4.18",
+        "examStartDateTime": "2026-11-30 14:00 (Asia/Calcutta)",
+        "locationName": "Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+        "statusDisplay": "Scheduled",
+        "userRhId": "ashopal1_in.ibm.com"
+      }
+    ]
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_30-11-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-11-30T00:03:01",
+  "log": [
+    "[00:01:40] Exam date: Monday, 30-11-2026",
+    "[00:01:48] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:02:01] Connected to Chrome",
+    "[00:02:01] Clicked the menu (3 lines)",
+    "[00:02:03] Clicked Exam Deliveries",
+    "[00:02:04] Exam Status = Scheduled",
+    "[00:02:06] Time Zone = Asia/Calcutta",
+    "[00:02:07] From date = 30-11-2026",
+    "[00:02:08] To date = 30-11-2026",
+    "[00:02:10] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[00:02:10] Searching location 2093",
+    "[00:02:16]   sudha sivaprakasam | EX280V418K: System Administrator in OpenShift v4.18 | 2026-11-30 13:30 (Asia/Calcutta)",
+    "[00:02:16]   location 2093: 1 exam(s)",
+    "[00:02:18] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[00:02:18] Searching location 2337",
+    "[00:02:25]   location 2337: 0 exam(s)",
+    "[00:02:27] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[00:02:27] Searching location 2394",
+    "[00:02:33]   Ashok kumar Palanivel | EX316V418K: Specialist in OpenShift Virtualization V4.18 | 2026-11-30 14:00 (Asia/Calcutta)",
+    "[00:02:33]   location 2394: 1 exam(s)",
+    "[00:02:33] Columns: ['CANDIDATE NAME', 'RED HAT ID', 'EMAIL', 'CONTACT NUMBER', 'EXAM CODE: NAME', 'ELIGIBILITY CODE', 'LOCATION NAME', 'EFFECTIVE DATE', 'STATUS']",
+    "[00:02:33] 2 scheduled exam(s) on 30-11-2026",
+    "[00:02:33] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_30-11-2026.xlsx",
+    "[00:02:37] Using the open web.whatsapp.com tab",
+    "[00:02:37] Waiting for WhatsApp Web to load",
+    "[00:02:41] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:02:47] File attached, sending",
+    "[00:02:50] Sent RedHat_Exams_30-11-2026.xlsx on WhatsApp",
+    "[00:02:53] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:02:58] File attached, sending",
+    "[00:03:01] Sent RedHat_Exams_30-11-2026.xlsx on WhatsApp"
+  ]
+}

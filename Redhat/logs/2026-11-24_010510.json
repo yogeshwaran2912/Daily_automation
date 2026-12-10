@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-24",
+  "started": "2026-11-24T01:03:05",
+  "columns": [],
+  "rows": {
+    "2093": [],
+    "2337": [],
+    "2394": []
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_24-11-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-11-24T01:05:10",
+  "log": [
+    "[01:03:05] Exam date: Tuesday, 24-11-2026",
+    "[01:03:09] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[01:03:14] Connected to Chrome",
+    "[01:03:15] Clicked the menu (3 lines)",
+    "[01:03:16] Clicked Exam Deliveries",
+    "[01:03:17] Exam Status = Scheduled",
+    "[01:03:19] Time Zone = Asia/Calcutta",
+    "[01:03:20] From date = 24-11-2026",
+    "[01:03:21] To date = 24-11-2026",
+    "[01:03:23] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[01:03:23] Searching location 2093",
+    "[01:03:26]   location 2093: 0 exam(s)",
+    "[01:03:28] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[01:03:28] Searching location 2337",
+    "[01:03:58]   location 2337: 0 exam(s)",
+    "[01:04:00] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[01:04:00] Searching location 2394",
+    "[01:04:28]   location 2394: 0 exam(s)",
+    "[01:04:28] Columns: []",
+    "[01:04:28] 0 scheduled exam(s) on 24-11-2026",
+    "[01:04:28] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_24-11-2026.xlsx",
+    "[01:04:31] Opening https://web.whatsapp.com/ in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[01:04:34] Waiting for WhatsApp Web to load",
+    "[01:04:53] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[01:04:58] Sent 'Red Hat exam - 24-11-2026 (Tuesday) - No exam found' on WhatsApp (no Excel file - no exams)",
+    "[01:05:04] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[01:05:08] Sent 'Red Hat exam - 24-11-2026 (Tuesday) - No exam found' on WhatsApp (no Excel file - no exams)"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-02",
+  "started": "2026-12-02T00:05:42",
+  "columns": [
+    {
+      "key": "candidateName",
+      "name": "CANDIDATE NAME"
+    },
+    {
+      "key": "userRhId",
+      "name": "RED HAT ID"
+    },
+    {
+      "key": "candidateEmail",
+      "name": "EMAIL"
+    },
+    {
+      "key": "candidateContactNumber",
+      "name": "CONTACT NUMBER"
+    },
+    {
+      "key": "examCodeName",
+      "name": "EXAM CODE: NAME"
+    },
+    {
+      "key": "eligibilityCode",
+      "name": "ELIGIBILITY CODE"
+    },
+    {
+      "key": "locationName",
+      "name": "LOCATION NAME"
+    },
+    {
+      "key": "examStartDateTime",
+      "name": "EFFECTIVE DATE"
+    },
+    {
+      "key": "statusDisplay",
+      "name": "STATUS"
+    }
+  ],
+  "rows": {
+    "2093": [],
+    "2337": [],
+    "2394": []
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_02-12-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-12-02T00:08:17",
+  "log": [
+    "[00:05:42] Exam date: Wednesday, 02-12-2026",
+    "[00:05:46] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:06:07] Connected to Chrome",
+    "[00:06:09] Clicked the menu (3 lines)",
+    "[00:06:10] Clicked Exam Deliveries",
+    "[00:06:11] Exam Status = Scheduled",
+    "[00:06:14] Time Zone = Asia/Calcutta",
+    "[00:06:15] From date = 02-12-2026",
+    "[00:06:16] To date = 02-12-2026",
+    "[00:06:18] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[00:06:18] Searching location 2093",
+    "[00:06:20]   skipped (other location): Manikandan Rajamanikkam | Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[00:06:20]   location 2093: 0 exam(s)",
+    "[00:06:22] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[00:06:22] Searching location 2337",
+    "[00:06:39]   skipped (other date): Manikandan Rajamanikkam | 2026-12-01 18:00 (Asia/Calcutta)",
+    "[00:06:39]   location 2337: 0 exam(s)",
+    "[00:06:41] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[00:06:41] Searching location 2394",
+    "[00:07:09]   skipped (other location): Manikandan Rajamanikkam | Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[00:07:09]   location 2394: 0 exam(s)",
+    "[00:07:09] Columns: ['CANDIDATE NAME', 'RED HAT ID', 'EMAIL', 'CONTACT NUMBER', 'EXAM CODE: NAME', 'ELIGIBILITY CODE', 'LOCATION NAME', 'EFFECTIVE DATE', 'STATUS']",
+    "[00:07:09] 0 scheduled exam(s) on 02-12-2026",
+    "[00:07:10] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_02-12-2026.xlsx",
+    "[00:07:14] Using the open web.whatsapp.com tab",
+    "[00:07:35] Waiting for WhatsApp Web to load",
+    "[00:08:02] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:08:05] Sent 'Red Hat exam - 02-12-2026 (Wednesday) - No exam found' on WhatsApp (no Excel file - no exams)",
+    "[00:08:11] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:08:15] Sent 'Red Hat exam - 02-12-2026 (Wednesday) - No exam found' on WhatsApp (no Excel file - no exams)"
+  ]
+}

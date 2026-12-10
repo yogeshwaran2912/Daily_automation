@@ -499,8 +499,27 @@ def my_tasks():
     return [data] if isinstance(data, dict) else data
 
 
+# Since 26-11-2026 one task runs everything, one at a time (Desktop\automation\Chain):
+# these old tasks are kept turned OFF on purpose - turning them on would run 3 programs at once.
+CHAIN_TASK = "Automation Chain 12AM"
+REPLACED_BY_CHAIN = {"PearsonVUE Daily 12AM", "RedHat Daily 1206AM", "PearsonVUE Nightly 1150PM", "RedHat Nightly 1140PM"}
+
+
+def check_chain_task():
+    code, out = powershell(f"(Get-ScheduledTask -TaskName '{CHAIN_TASK}' -ErrorAction SilentlyContinue).State")
+    state = out.strip()
+    if not state:
+        bad(f"task '{CHAIN_TASK}' is missing - run Desktop\\automation\\Chain\\install_chain_task.ps1")
+    elif state == "Disabled":
+        code, out = powershell(f"Enable-ScheduledTask -TaskName '{CHAIN_TASK}' | Out-Null")
+        (fix if code == 0 else bad)(f"task '{CHAIN_TASK}' was turned off - " + ("turned on" if code == 0 else out[:100]))
+    else:
+        log(f"   OK      task '{CHAIN_TASK}' is on (runs everything, one at a time)")
+
+
 def check_tasks():
     title("Windows Task Scheduler")
+    check_chain_task()
     tasks = my_tasks()
     if tasks is None:
         bad("Task Scheduler could not be read")
@@ -508,12 +527,17 @@ def check_tasks():
     names = {t["Name"]: t for t in tasks}
     saved = {x.stem: x for x in (GOOD / "tasks").glob("*.xml")} if (GOOD / "tasks").exists() else {}
     for name, xml in saved.items():
+        if name in REPLACED_BY_CHAIN:
+            continue
         if name not in names:
             x = str(xml).replace("'", "''")
             code, out = powershell(f"Register-ScheduledTask -TaskName '{name}' -Xml (Get-Content -Raw '{x}') | Out-Null")
             (fix if code == 0 else bad)(f"task '{name}' was missing - " + ("created again" if code == 0 else
                                                                              f"could not create it: {out.strip()[:120]}"))
     for name, t in names.items():
+        if name in REPLACED_BY_CHAIN:
+            log(f"   OK      task '{name}' is {t['State'].lower()} - replaced by '{CHAIN_TASK}'")
+            continue
         if t["State"] == "Disabled":
             code, out = powershell(f"Enable-ScheduledTask -TaskName '{name}' | Out-Null")
             (fix if code == 0 else bad)(f"task '{name}' was turned off - " + ("turned on" if code == 0 else out[:100]))
@@ -601,6 +625,22 @@ def summary():
     log(f"Log: {LOG_FILE}")
 
 
+def password_ok():
+    """Repair needs the same password as unlock.bat (same 3-tries / 24-hour block).
+    The password of the first program folder with a vault is asked."""
+    import importlib.util
+    for p in programs():
+        sv = p / "secure_vault.py"
+        if sv.exists() and (p / "vault" / "vault.json").exists():
+            spec = importlib.util.spec_from_file_location("secure_vault_for_repair", sv)
+            mod = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(mod)
+            print(f"  Password for {p.name} (the same one unlock.bat asks):")
+            return mod.check() == 0
+    print("  No password is set for this project yet - run lock.bat in the program folder first.")
+    return False
+
+
 VERSION = "0.1"
 AUTHOR = "YOGESHWARAN TL"
 
@@ -621,6 +661,12 @@ def main():
     print("=" * 82)
     print(f"  REPAIR TOOL - {ROOT.name}")
     print("=" * 82)
+    if not sys.stdin or not sys.stdin.isatty():
+        print("  Repair needs the password - run Repair.bat by double-clicking it.")
+        sys.exit(1)
+    if not password_ok():
+        print("  Repair not started.")
+        sys.exit(1)
     arg = sys.argv[1] if len(sys.argv) > 1 else ""
     if not arg:
         print("  1. Quick repair   (stop, unlock, clean, check and fix)")

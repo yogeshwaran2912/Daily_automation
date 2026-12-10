@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-30",
+  "started": "2026-11-30T00:00:12",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_30-11-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-11-30T00:01:34",
+  "log": [
+    "[00:00:12] Exam date: Monday, 30-11-2026",
+    "[00:00:20] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:00:56] Connected to Chrome",
+    "[00:00:56] Opening Pearson VUE login page",
+    "[00:01:00] Already logged in",
+    "[00:01:02] Clicked Site Manager",
+    "[00:01:04] Clicked Availability",
+    "[00:01:06] Clicked Roster",
+    "[00:01:09] Set exam date 30-11-2026",
+    "[00:01:12] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[00:01:12] 0 exam(s) on 30-11-2026",
+    "[00:01:12] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_30-11-2026.xlsx",
+    "[00:01:16] Using the open web.whatsapp.com tab",
+    "[00:01:17] Waiting for WhatsApp Web to load",
+    "[00:01:21] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:01:24] Sent 'Pearson VUE exam - 30-11-2026 (Monday) - No exam found' on WhatsApp (no Excel file - no exams)",
+    "[00:01:29] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:01:32] Sent 'Pearson VUE exam - 30-11-2026 (Monday) - No exam found' on WhatsApp (no Excel file - no exams)"
+  ]
+}

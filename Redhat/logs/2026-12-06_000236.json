@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-06",
+  "started": "2026-12-06T00:01:30",
+  "columns": [],
+  "rows": {
+    "2093": [],
+    "2337": [],
+    "2394": []
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_06-12-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-12-06T00:02:36",
+  "log": [
+    "[00:01:30] Exam date: Sunday, 06-12-2026",
+    "[00:01:34] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:01:41] Connected to Chrome",
+    "[00:01:42] Clicked the menu (3 lines)",
+    "[00:01:43] Clicked Exam Deliveries",
+    "[00:01:44] Exam Status = Scheduled",
+    "[00:01:47] Time Zone = Asia/Calcutta",
+    "[00:01:48] From date = 06-12-2026",
+    "[00:01:48] To date = 06-12-2026",
+    "[00:01:50] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[00:01:51] Searching location 2093",
+    "[00:01:57]   location 2093: 0 exam(s)",
+    "[00:01:59] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[00:01:59] Searching location 2337",
+    "[00:02:05]   location 2337: 0 exam(s)",
+    "[00:02:07] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[00:02:08] Searching location 2394",
+    "[00:02:14]   location 2394: 0 exam(s)",
+    "[00:02:14] Columns: []",
+    "[00:02:14] 0 scheduled exam(s) on 06-12-2026",
+    "[00:02:14] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_06-12-2026.xlsx",
+    "[00:02:18] Using the open web.whatsapp.com tab",
+    "[00:02:19] Waiting for WhatsApp Web to load",
+    "[00:02:23] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:02:26] Sent 'Red Hat exam - 06-12-2026 (Sunday) - No exam found' on WhatsApp (no Excel file - no exams)",
+    "[00:02:31] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:02:34] Sent 'Red Hat exam - 06-12-2026 (Sunday) - No exam found' on WhatsApp (no Excel file - no exams)"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-27",
+  "started": "2026-11-27T00:35:53",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "6:00 AM",
+      "PRAVEEN",
+      "S",
+      "Amazon Web Services",
+      "CLF-C02",
+      "Yes"
+    ],
+    [
+      "7:00 AM",
+      "Praveen",
+      "Kumar P",
+      "Amazon Web Services",
+      "CLF-C02",
+      "Yes"
+    ],
+    [
+      "8:15 AM",
+      "Senthil Kumar",
+      "Anbupalam",
+      "Anthropic",
+      "CCDV-F",
+      "No"
+    ],
+    [
+      "9:15 AM",
+      "Sathiyabharathi",
+      "N",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "11:00 AM",
+      "Murugesa",
+      "Pandian",
+      "Anthropic",
+      "CCDV-F",
+      "No"
+    ],
+    [
+      "1:15 PM",
+      "A R",
+      "Monica",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "2:00 PM",
+      "Murugesa",
+      "Pandian",
+      "Anthropic",
+      "CCAR-P",
+      "No"
+    ],
+    [
+      "3:30 PM",
+      "Prabhuram",
+      "Devaraj",
+      "Microsoft",
+      "DP-900",
+      "No"
+    ],
+    [
+      "4:15 PM",
+      "Vaishnavi",
+      "Vaishnavi N",
+      "Anthropic",
+      "CCDV-F",
+      "No"
+    ],
+    [
+      "4:45 PM",
+      "Sowmya",
+      "C R",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "6:30 PM",
+      "prakash",
+      "V",
+      "Microsoft",
+      "DP-700",
+      "No"
+    ],
+    [
+      "7:00 PM",
+      "Ajay Kumar",
+      "A",
+      "Nokia",
+      "4A0-100",
+      "No"
+    ],
+    [
+      "9:00 PM",
+      "R",
+      "Harikrishnan",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_27-11-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-11-27T00:36:46",
+  "log": [
+    "[00:16:31] A Nightly program (Red Hat / Pearson VUE) is using Chrome - waiting for it to finish",
+    "[00:35:53] Exam date: Friday, 27-11-2026",
+    "[00:35:56] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:36:00] Connected to Chrome",
+    "[00:36:00] Opening Pearson VUE login page",
+    "[00:36:04] Login page changed while typing (the auto-login extension) - waiting for it (1/3)",
+    "[00:36:06] Logged in (by the auto-login extension)",
+    "[00:36:07] Clicked Site Manager",
+    "[00:36:11] Clicked Availability",
+    "[00:36:14] Clicked Roster",
+    "[00:36:16] Set exam date 27-11-2026",
+    "[00:36:19] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[00:36:19] 13 exam(s) on 27-11-2026",
+    "[00:36:20] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_27-11-2026.xlsx",
+    "[00:36:23] Using the open web.whatsapp.com tab",
+    "[00:36:24] Waiting for WhatsApp Web to load",
+    "[00:36:28] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:36:33] File attached, sending",
+    "[00:36:36] Sent PearsonVUE_Exams_27-11-2026.xlsx on WhatsApp",
+    "[00:36:39] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:36:44] File attached, sending",
+    "[00:36:46] Sent PearsonVUE_Exams_27-11-2026.xlsx on WhatsApp"
+  ]
+}

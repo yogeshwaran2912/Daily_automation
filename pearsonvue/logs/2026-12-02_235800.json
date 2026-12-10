@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "started": "2026-12-02T23:57:38",
+  "finished": "2026-12-02T23:58:00",
+  "log": [
+    "[23:57:38] Exam date: Wednesday, 02-12-2026",
+    "[23:57:42] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[23:57:49] Connected to Chrome",
+    "[23:57:49] Opening Pearson VUE login page",
+    "[23:57:51] Login submitted"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-23",
+  "started": "2026-11-23T00:06:03",
+  "columns": [
+    {
+      "key": "candidateName",
+      "name": "CANDIDATE NAME"
+    },
+    {
+      "key": "userRhId",
+      "name": "RED HAT ID"
+    },
+    {
+      "key": "candidateEmail",
+      "name": "EMAIL"
+    },
+    {
+      "key": "candidateContactNumber",
+      "name": "CONTACT NUMBER"
+    },
+    {
+      "key": "examCodeName",
+      "name": "EXAM CODE: NAME"
+    },
+    {
+      "key": "eligibilityCode",
+      "name": "ELIGIBILITY CODE"
+    },
+    {
+      "key": "locationName",
+      "name": "LOCATION NAME"
+    },
+    {
+      "key": "examStartDateTime",
+      "name": "EFFECTIVE DATE"
+    },
+    {
+      "key": "statusDisplay",
+      "name": "STATUS"
+    }
+  ],
+  "rows": {
+    "2093": [],
+    "2337": [
+      {
+        "candidateContactNumber": "7879860107",
+        "candidateEmail": "bartysrujan5739@gmail.com",
+        "candidateName": "Barty Srujan",
+        "eligibilityCode": "LMS-2940645-RETAKE.1",
+        "examCodeName": "EX200V10K: Red Hat Certified System Administrator v10.0",
+        "examStartDateTime": "2026-11-23 16:45 (Asia/Calcutta)",
+        "locationName": "Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+        "statusDisplay": "Scheduled",
+        "userRhId": "bartysrujan5739@gmail.com"
+      }
+    ],
+    "2394": [
+      {
+        "candidateContactNumber": "9600184523",
+        "candidateEmail": "akashab5432@gmail.com",
+        "candidateName": "Akash B",
+        "eligibilityCode": "LMS-2659039-RETAKE.1",
+        "examCodeName": "EX200V10K: Red Hat Certified System Administrator v10.0",
+        "examStartDateTime": "2026-11-23 13:00 (Asia/Calcutta)",
+        "locationName": "Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+        "statusDisplay": "Scheduled",
+        "userRhId": "akash5432"
+      }
+    ]
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_23-11-2026.xlsx",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\redhat_daily.py\", line 966, in main\n    send_whatsapp(cfg, date, path, count)\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\redhat_daily.py\", line 916, in send_whatsapp\n    raise RuntimeError(f\"WhatsApp not sent to: {', '.join(failed)}\")\nRuntimeError: WhatsApp not sent to: Ranjit sir Advantage pro, Team Advantage Pro💐\n",
+  "finished": "2026-11-23T00:09:36",
+  "log": [
+    "[00:06:03] Exam date: Monday, 23-11-2026",
+    "[00:06:07] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:06:10] Connected to Chrome",
+    "[00:06:10] Clicked the menu (3 lines)",
+    "[00:06:12] Clicked Exam Deliveries",
+    "[00:06:13] Exam Status = Scheduled",
+    "[00:06:15] Time Zone = Asia/Calcutta",
+    "[00:06:16] From date = 23-11-2026",
+    "[00:06:17] To date = 23-11-2026",
+    "[00:06:19] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[00:06:19] Searching location 2093",
+    "[00:06:26]   location 2093: 0 exam(s)",
+    "[00:06:27] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[00:06:28] Searching location 2337",
+    "[00:06:34]   Barty Srujan | EX200V10K: Red Hat Certified System Administrator v10.0 | 2026-11-23 16:45 (Asia/Calcutta)",
+    "[00:06:34]   location 2337: 1 exam(s)",
+    "[00:06:36] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[00:06:36] Searching location 2394",
+    "[00:06:43]   Akash B | EX200V10K: Red Hat Certified System Administrator v10.0 | 2026-11-23 13:00 (Asia/Calcutta)",
+    "[00:06:43]   location 2394: 1 exam(s)",
+    "[00:06:43] Columns: ['CANDIDATE NAME', 'RED HAT ID', 'EMAIL', 'CONTACT NUMBER', 'EXAM CODE: NAME', 'ELIGIBILITY CODE', 'LOCATION NAME', 'EFFECTIVE DATE', 'STATUS']",
+    "[00:06:43] 2 scheduled exam(s) on 23-11-2026",
+    "[00:06:43] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_23-11-2026.xlsx",
+    "[00:06:52] Opening https://web.whatsapp.com/ in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:06:56] Waiting for WhatsApp Web to load",
+    "[00:08:01] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:08:37] FAILED to send to 'Ranjit sir Advantage pro': 'Document' not found in the WhatsApp attach menu",
+    "[00:09:01] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:09:35] FAILED to send to 'Team Advantage Pro💐': 'Document' not found in the WhatsApp attach menu",
+    "[00:09:35] FAILED: WhatsApp not sent to: Ranjit sir Advantage pro, Team Advantage Pro💐",
+    "[00:09:36] Screenshot saved: 2026-11-23_000935_error.png"
+  ]
+}

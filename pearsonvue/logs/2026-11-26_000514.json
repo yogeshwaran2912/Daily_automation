@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-26",
+  "started": "2026-11-26T00:00:26",
+  "header": [
+    "Start time",
+    "First/Middle name",
+    "Last name",
+    "Client",
+    "Exam code",
+    "Accommodations"
+  ],
+  "rows": [
+    [
+      "6:00 AM",
+      "Rajeswari",
+      "C",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "6:00 AM",
+      "Shankar",
+      "V",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "8:15 AM",
+      "P A",
+      "Venkat",
+      "ServiceNow",
+      "CAD",
+      "No"
+    ],
+    [
+      "9:15 AM",
+      "Ajay",
+      "K",
+      "ServiceNow",
+      "CAD",
+      "No"
+    ],
+    [
+      "9:45 AM",
+      "Kavitha",
+      "V",
+      "Anthropic",
+      "CCAO-F",
+      "No"
+    ],
+    [
+      "10:45 AM",
+      "Yogeshwar Rao",
+      "Janarthana",
+      "Microsoft",
+      "GH-300",
+      "No"
+    ],
+    [
+      "12:00 PM",
+      "Sree Prakash",
+      "Kalarikkal",
+      "Salesforce",
+      "Plat-Dev-201",
+      "No"
+    ],
+    [
+      "2:15 PM",
+      "Francis Rajareeham",
+      "S",
+      "Nokia",
+      "4A0-114",
+      "No"
+    ],
+    [
+      "3:30 PM",
+      "Govindraj",
+      "K",
+      "Nokia",
+      "4A0-100",
+      "No"
+    ],
+    [
+      "4:00 PM",
+      "Shree varshini",
+      "S",
+      "Amazon Web Services",
+      "DVA-C02",
+      "No"
+    ],
+    [
+      "5:30 PM",
+      "Abdul Hameed",
+      "Yunus",
+      "Salesforce",
+      "Plat-Dev-301",
+      "No"
+    ],
+    [
+      "8:00 PM",
+      "Valan",
+      "Tamil Dasan",
+      "Anthropic",
+      "CCAR-F",
+      "No"
+    ],
+    [
+      "8:30 PM",
+      "Vikash",
+      "Gupta",
+      "Anthropic",
+      "CCAR-P",
+      "No"
+    ]
+  ],
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_26-11-2026.xlsx",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\pvue_daily.py\", line 881, in main\n    send_whatsapp(cfg, date, path, len(rows))\n  File \"C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\pvue_daily.py\", line 824, in send_whatsapp\n    raise RuntimeError(f\"WhatsApp not sent to: {', '.join(failed)}\")\nRuntimeError: WhatsApp not sent to: Team Advantage Pro💐\n",
+  "finished": "2026-11-26T00:05:14",
+  "log": [
+    "[00:00:26] Exam date: Thursday, 26-11-2026",
+    "[00:00:36] Opening https://connect.pearsonvue.com/Connect/#/authenticate in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:00:53] Connected to Chrome",
+    "[00:00:53] Opening Pearson VUE login page",
+    "[00:00:55] Login submitted",
+    "[00:01:16] Clicked Site Manager",
+    "[00:01:18] Clicked Availability",
+    "[00:01:26] Clicked Roster",
+    "[00:01:34] Roster columns: ['Start time', 'First/Middle name', 'Last name', 'Client', 'Exam code', 'Accommodations', 'Row actions']",
+    "[00:01:34] 13 exam(s) on 26-11-2026",
+    "[00:01:35] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\pearsonvue\\reports\\PearsonVUE_Exams_26-11-2026.xlsx",
+    "[00:01:48] Opening https://web.whatsapp.com/ in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:01:52] Waiting for WhatsApp Web to load",
+    "[00:03:55] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:04:46] File attached, sending",
+    "[00:04:53] Sent PearsonVUE_Exams_26-11-2026.xlsx on WhatsApp",
+    "[00:05:08] Opening chat 'Team Advantage Pro💐' failed (TypeError) - trying again",
+    "[00:05:11] Opening chat 'Team Advantage Pro💐' failed (NoSuchWindowException) - trying again",
+    "[00:05:14] FAILED to send to 'Team Advantage Pro💐': Message: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: chrome=130.0.6723.119)\nStacktrace:\n\tGetHandleVerifier [0x00007FF6A12B38A5+3004357]\n\t(No symbol) [0x00007FF6A0F49970]\n\t(No symbol) [0x00007FF6A0DF582A]\n\t(No symbol) [0x00007FF6A0DCFA75]\n\t(No symbol) [0x00007FF6A0E72C77]\n\t(No symbol) [0x00007FF6A0E8B351]\n\t(No symbol) [0x00007FF6A0E6B983]\n\t(No symbol) [0x00007FF6A0E37628]\n\t(No symbol) [0x00007FF6A0E38791]\n\tGetHandleVerifier [0x00007FF6A12DA00D+3161901]\n\tGetHandleVerifier [0x00007FF6A132E060+3506048]\n\tGetHandleVerifier [0x00007FF6A132400D+3465005]\n\tGetHandleVerifier [0x00007FF6A10A0EEB+830987]\n\t(No symbol) [0x00007FF6A0F5467F]\n\t(No symbol) [0x00007FF6A0F509D4]\n\t(No symbol) [0x00007FF6A0F50B6D]\n\t(No symbol) [0x00007FF6A0F40149]\n\tBaseThreadInitThunk [0x00007FFA1CE27374+20]\n\tRtlUserThreadStart [0x00007FFA1DFDCC91+33]\n",
+    "[00:05:14] FAILED: WhatsApp not sent to: Team Advantage Pro💐"
+  ]
+}

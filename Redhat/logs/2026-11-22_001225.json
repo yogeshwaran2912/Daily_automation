@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-22",
+  "started": "2026-11-22T00:06:13",
+  "columns": [],
+  "rows": {
+    "2093": [],
+    "2337": [],
+    "2394": []
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_22-11-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-11-22T00:12:25",
+  "log": [
+    "[00:06:13] Exam date: Sunday, 22-11-2026",
+    "[00:06:13] Waiting for the other daily program to finish with Chrome",
+    "[00:09:30] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:10:00] Connected to Chrome",
+    "[00:10:03] Clicked the menu (3 lines)",
+    "[00:10:06] Clicked Exam Deliveries",
+    "[00:10:07] Exam Status = Scheduled",
+    "[00:10:11] Time Zone = Asia/Calcutta",
+    "[00:10:13] From date = 22-11-2026",
+    "[00:10:15] To date = 22-11-2026",
+    "[00:10:18] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[00:10:18] Searching location 2093",
+    "[00:10:24]   location 2093: 0 exam(s)",
+    "[00:10:28] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[00:10:28] Searching location 2337",
+    "[00:10:35]   location 2337: 0 exam(s)",
+    "[00:10:37] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[00:10:37] Searching location 2394",
+    "[00:10:43]   location 2394: 0 exam(s)",
+    "[00:10:43] Columns: []",
+    "[00:10:43] 0 scheduled exam(s) on 22-11-2026",
+    "[00:10:44] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_22-11-2026.xlsx",
+    "[00:11:07] Using the open web.whatsapp.com tab",
+    "[00:11:08] Waiting for WhatsApp Web to load",
+    "[00:11:43] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:11:50] Sent 'Red Hat exam - 22-11-2026 (Sunday) - No exam found' on WhatsApp (no Excel file - no exams)",
+    "[00:12:17] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:12:23] Sent 'Red Hat exam - 22-11-2026 (Sunday) - No exam found' on WhatsApp (no Excel file - no exams)"
+  ]
+}

@@ -50,5 +50,40 @@ def pearson_login(driver, cfg):
 
 m.pearson_login = pearson_login
 
+
+NIGHTLY_LOCK = Path(__file__).resolve().parent.parent.parent / ".nightly_running"
+
+
+def _pid_alive(pid):
+    import ctypes
+    h = ctypes.windll.kernel32.OpenProcess(0x1000, False, int(pid))  # PROCESS_QUERY_LIMITED_INFORMATION
+    if not h:
+        return False
+    code = ctypes.c_ulong()
+    ctypes.windll.kernel32.GetExitCodeProcess(h, ctypes.byref(code))
+    ctypes.windll.kernel32.CloseHandle(h)
+    return code.value == 259  # STILL_ACTIVE
+
+
+def wait_for_nightly(log, timeout=3600):
+    """One program at a time on this computer: if a Red Hat / Pearson VUE Nightly run
+    holds Chrome (the .nightly_running folder in Desktop automation), wait for it (at most `timeout` seconds)."""
+    end = time.time() + timeout
+    said = False
+    while NIGHTLY_LOCK.exists() and time.time() < end:
+        try:
+            pids = (NIGHTLY_LOCK / "owner.txt").read_text().split()
+        except OSError:
+            pids = []
+        if pids and not any(_pid_alive(p) for p in pids if p.isdigit()):
+            return  # left behind by a program that is gone
+        if not said:
+            log("A Nightly program (Red Hat / Pearson VUE) is using Chrome - waiting for it to finish")
+            said = True
+        time.sleep(10)
+    if NIGHTLY_LOCK.exists() and time.time() >= end:
+        log("The Nightly program is still running after 60 minutes - going on anyway")
+
 if __name__ == "__main__":
+    wait_for_nightly(m.log)
     m.main()

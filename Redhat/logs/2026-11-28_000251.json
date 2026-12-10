@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-28",
+  "started": "2026-11-28T00:01:39",
+  "columns": [],
+  "rows": {
+    "2093": [],
+    "2337": [],
+    "2394": []
+  },
+  "excel": "C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_28-11-2026.xlsx",
+  "whatsapp": "sent",
+  "finished": "2026-11-28T00:02:51",
+  "log": [
+    "[00:01:39] Exam date: Saturday, 28-11-2026",
+    "[00:01:43] Opening https://rhtapps.redhat.com/individualexamscheduler/#/AdmManageEligibilities in Chrome profile 'Profile 37' (Advantage pro - Chrome.lnk)",
+    "[00:01:55] Connected to Chrome",
+    "[00:01:56] Clicked the menu (3 lines)",
+    "[00:01:57] Clicked Exam Deliveries",
+    "[00:01:58] Exam Status = Scheduled",
+    "[00:02:01] Time Zone = Asia/Calcutta",
+    "[00:02:01] From date = 28-11-2026",
+    "[00:02:02] To date = 28-11-2026",
+    "[00:02:04] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2093",
+    "[00:02:04] Searching location 2093",
+    "[00:02:11]   location 2093: 0 exam(s)",
+    "[00:02:13] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2337",
+    "[00:02:13] Searching location 2337",
+    "[00:02:19]   location 2337: 0 exam(s)",
+    "[00:02:21] Location = Advantage Pro – (Vectra Technosoft Pvt. Ltd)- 2394",
+    "[00:02:21] Searching location 2394",
+    "[00:02:28]   location 2394: 0 exam(s)",
+    "[00:02:28] Columns: []",
+    "[00:02:28] 0 scheduled exam(s) on 28-11-2026",
+    "[00:02:28] Excel saved: C:\\Users\\ADV PRO\\Desktop\\Automation\\Daily_automation\\Redhat\\reports\\RedHat_Exams_28-11-2026.xlsx",
+    "[00:02:32] Using the open web.whatsapp.com tab",
+    "[00:02:35] Waiting for WhatsApp Web to load",
+    "[00:02:39] Opened WhatsApp chat 'Ranjit Sir Advantage Pro'",
+    "[00:02:41] Sent 'Red Hat exam - 28-11-2026 (Saturday) - No exam found' on WhatsApp (no Excel file - no exams)",
+    "[00:02:47] Opened WhatsApp chat 'Team Advantage Pro💐'",
+    "[00:02:49] Sent 'Red Hat exam - 28-11-2026 (Saturday) - No exam found' on WhatsApp (no Excel file - no exams)"
+  ]
+}
